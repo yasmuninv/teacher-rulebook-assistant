@@ -1,0 +1,6 @@
+grep:
+  base_url: https://data.udir.no/kl06/v201906
+  curriculum: MAT01-06
+  language: nob
+  fallback_language: default
+  needs_api_key: true
