@@ -6,6 +6,7 @@ import requests
 
 from rulebook.text import pick_text
 
+
 def get_json(url):
     headers = {"x-api-key": os.environ["GREP_API_KEY"]}
     response = requests.get(url, headers=headers, timeout=30)
